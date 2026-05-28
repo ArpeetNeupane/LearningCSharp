@@ -1,0 +1,300 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Arpeet\\Visual Studio\\C# Repos\\FirstApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E957674B-C376-4E21-8C18-F7C56E5D479B}|FirstApp\\FirstApp.csproj|d:\\arpeet\\visual studio\\c# repos\\firstapp\\firstapp\\fibonacci.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E957674B-C376-4E21-8C18-F7C56E5D479B}|FirstApp\\FirstApp.csproj|solutionrelative:firstapp\\fibonacci.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E957674B-C376-4E21-8C18-F7C56E5D479B}|FirstApp\\FirstApp.csproj|d:\\arpeet\\visual studio\\c# repos\\firstapp\\firstapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E957674B-C376-4E21-8C18-F7C56E5D479B}|FirstApp\\FirstApp.csproj|solutionrelative:firstapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E957674B-C376-4E21-8C18-F7C56E5D479B}|FirstApp\\FirstApp.csproj|d:\\arpeet\\visual studio\\c# repos\\firstapp\\firstapp\\reversenumber.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E957674B-C376-4E21-8C18-F7C56E5D479B}|FirstApp\\FirstApp.csproj|solutionrelative:firstapp\\reversenumber.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E957674B-C376-4E21-8C18-F7C56E5D479B}|FirstApp\\FirstApp.csproj|d:\\arpeet\\visual studio\\c# repos\\firstapp\\firstapp\\factorial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E957674B-C376-4E21-8C18-F7C56E5D479B}|FirstApp\\FirstApp.csproj|solutionrelative:firstapp\\factorial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E957674B-C376-4E21-8C18-F7C56E5D479B}|FirstApp\\FirstApp.csproj|d:\\arpeet\\visual studio\\c# repos\\firstapp\\firstapp\\multtable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E957674B-C376-4E21-8C18-F7C56E5D479B}|FirstApp\\FirstApp.csproj|solutionrelative:firstapp\\multtable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E957674B-C376-4E21-8C18-F7C56E5D479B}|FirstApp\\FirstApp.csproj|d:\\arpeet\\visual studio\\c# repos\\firstapp\\firstapp\\sumofn.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E957674B-C376-4E21-8C18-F7C56E5D479B}|FirstApp\\FirstApp.csproj|solutionrelative:firstapp\\sumofn.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E957674B-C376-4E21-8C18-F7C56E5D479B}|FirstApp\\FirstApp.csproj|d:\\arpeet\\visual studio\\c# repos\\firstapp\\firstapp\\grade.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E957674B-C376-4E21-8C18-F7C56E5D479B}|FirstApp\\FirstApp.csproj|solutionrelative:firstapp\\grade.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E957674B-C376-4E21-8C18-F7C56E5D479B}|FirstApp\\FirstApp.csproj|d:\\arpeet\\visual studio\\c# repos\\firstapp\\firstapp\\votability.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E957674B-C376-4E21-8C18-F7C56E5D479B}|FirstApp\\FirstApp.csproj|solutionrelative:firstapp\\votability.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E957674B-C376-4E21-8C18-F7C56E5D479B}|FirstApp\\FirstApp.csproj|d:\\arpeet\\visual studio\\c# repos\\firstapp\\firstapp\\largest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E957674B-C376-4E21-8C18-F7C56E5D479B}|FirstApp\\FirstApp.csproj|solutionrelative:firstapp\\largest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E957674B-C376-4E21-8C18-F7C56E5D479B}|FirstApp\\FirstApp.csproj|d:\\arpeet\\visual studio\\c# repos\\firstapp\\firstapp\\oddeven.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E957674B-C376-4E21-8C18-F7C56E5D479B}|FirstApp\\FirstApp.csproj|solutionrelative:firstapp\\oddeven.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E957674B-C376-4E21-8C18-F7C56E5D479B}|FirstApp\\FirstApp.csproj|d:\\arpeet\\visual studio\\c# repos\\firstapp\\firstapp\\mathoperations.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E957674B-C376-4E21-8C18-F7C56E5D479B}|FirstApp\\FirstApp.csproj|solutionrelative:firstapp\\mathoperations.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E957674B-C376-4E21-8C18-F7C56E5D479B}|FirstApp\\FirstApp.csproj|d:\\arpeet\\visual studio\\c# repos\\firstapp\\firstapp\\w2q6.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E957674B-C376-4E21-8C18-F7C56E5D479B}|FirstApp\\FirstApp.csproj|solutionrelative:firstapp\\w2q6.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E957674B-C376-4E21-8C18-F7C56E5D479B}|FirstApp\\FirstApp.csproj|d:\\arpeet\\visual studio\\c# repos\\firstapp\\firstapp\\w2q5.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E957674B-C376-4E21-8C18-F7C56E5D479B}|FirstApp\\FirstApp.csproj|solutionrelative:firstapp\\w2q5.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E957674B-C376-4E21-8C18-F7C56E5D479B}|FirstApp\\FirstApp.csproj|d:\\arpeet\\visual studio\\c# repos\\firstapp\\firstapp\\w2q4.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E957674B-C376-4E21-8C18-F7C56E5D479B}|FirstApp\\FirstApp.csproj|solutionrelative:firstapp\\w2q4.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E957674B-C376-4E21-8C18-F7C56E5D479B}|FirstApp\\FirstApp.csproj|d:\\arpeet\\visual studio\\c# repos\\firstapp\\firstapp\\circle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E957674B-C376-4E21-8C18-F7C56E5D479B}|FirstApp\\FirstApp.csproj|solutionrelative:firstapp\\circle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E957674B-C376-4E21-8C18-F7C56E5D479B}|FirstApp\\FirstApp.csproj|d:\\arpeet\\visual studio\\c# repos\\firstapp\\firstapp\\w2q3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E957674B-C376-4E21-8C18-F7C56E5D479B}|FirstApp\\FirstApp.csproj|solutionrelative:firstapp\\w2q3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E957674B-C376-4E21-8C18-F7C56E5D479B}|FirstApp\\FirstApp.csproj|d:\\arpeet\\visual studio\\c# repos\\firstapp\\firstapp\\w2q1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E957674B-C376-4E21-8C18-F7C56E5D479B}|FirstApp\\FirstApp.csproj|solutionrelative:firstapp\\w2q1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Arpeet\\Visual Studio\\C# Repos\\FirstApp\\FirstApp\\Program.cs",
+              "RelativeDocumentMoniker": "FirstApp\\Program.cs",
+              "ToolTip": "D:\\Arpeet\\Visual Studio\\C# Repos\\FirstApp\\FirstApp\\Program.cs",
+              "RelativeToolTip": "FirstApp\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-02T03:21:49.917Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "W2Q1.cs",
+              "DocumentMoniker": "D:\\Arpeet\\Visual Studio\\C# Repos\\FirstApp\\FirstApp\\W2Q1.cs",
+              "RelativeDocumentMoniker": "FirstApp\\W2Q1.cs",
+              "ToolTip": "D:\\Arpeet\\Visual Studio\\C# Repos\\FirstApp\\FirstApp\\W2Q1.cs",
+              "RelativeToolTip": "FirstApp\\W2Q1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-02T03:27:12.918Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Circle.cs",
+              "DocumentMoniker": "D:\\Arpeet\\Visual Studio\\C# Repos\\FirstApp\\FirstApp\\Circle.cs",
+              "RelativeDocumentMoniker": "FirstApp\\Circle.cs",
+              "ToolTip": "D:\\Arpeet\\Visual Studio\\C# Repos\\FirstApp\\FirstApp\\Circle.cs",
+              "RelativeToolTip": "FirstApp\\Circle.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-02T03:31:18.088Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "W2Q3.cs",
+              "DocumentMoniker": "D:\\Arpeet\\Visual Studio\\C# Repos\\FirstApp\\FirstApp\\W2Q3.cs",
+              "RelativeDocumentMoniker": "FirstApp\\W2Q3.cs",
+              "ToolTip": "D:\\Arpeet\\Visual Studio\\C# Repos\\FirstApp\\FirstApp\\W2Q3.cs",
+              "RelativeToolTip": "FirstApp\\W2Q3.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAADwvyUAAABRAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-02T03:52:47.275Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "W2Q4.cs",
+              "DocumentMoniker": "D:\\Arpeet\\Visual Studio\\C# Repos\\FirstApp\\FirstApp\\W2Q4.cs",
+              "RelativeDocumentMoniker": "FirstApp\\W2Q4.cs",
+              "ToolTip": "D:\\Arpeet\\Visual Studio\\C# Repos\\FirstApp\\FirstApp\\W2Q4.cs",
+              "RelativeToolTip": "FirstApp\\W2Q4.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAuwBcAAABJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-02T04:12:50.522Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "W2Q5.cs",
+              "DocumentMoniker": "D:\\Arpeet\\Visual Studio\\C# Repos\\FirstApp\\FirstApp\\W2Q5.cs",
+              "RelativeDocumentMoniker": "FirstApp\\W2Q5.cs",
+              "ToolTip": "D:\\Arpeet\\Visual Studio\\C# Repos\\FirstApp\\FirstApp\\W2Q5.cs",
+              "RelativeToolTip": "FirstApp\\W2Q5.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABcAAABfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-02T04:31:49.21Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "W2Q6.cs",
+              "DocumentMoniker": "D:\\Arpeet\\Visual Studio\\C# Repos\\FirstApp\\FirstApp\\W2Q6.cs",
+              "RelativeDocumentMoniker": "FirstApp\\W2Q6.cs",
+              "ToolTip": "D:\\Arpeet\\Visual Studio\\C# Repos\\FirstApp\\FirstApp\\W2Q6.cs",
+              "RelativeToolTip": "FirstApp\\W2Q6.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-02T04:43:15.518Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Fibonacci.cs",
+              "DocumentMoniker": "D:\\Arpeet\\Visual Studio\\C# Repos\\FirstApp\\FirstApp\\Fibonacci.cs",
+              "RelativeDocumentMoniker": "FirstApp\\Fibonacci.cs",
+              "ToolTip": "D:\\Arpeet\\Visual Studio\\C# Repos\\FirstApp\\FirstApp\\Fibonacci.cs",
+              "RelativeToolTip": "FirstApp\\Fibonacci.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAswBYAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T16:39:22.39Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ReverseNumber.cs",
+              "DocumentMoniker": "D:\\Arpeet\\Visual Studio\\C# Repos\\FirstApp\\FirstApp\\ReverseNumber.cs",
+              "RelativeDocumentMoniker": "FirstApp\\ReverseNumber.cs",
+              "ToolTip": "D:\\Arpeet\\Visual Studio\\C# Repos\\FirstApp\\FirstApp\\ReverseNumber.cs",
+              "RelativeToolTip": "FirstApp\\ReverseNumber.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAADwvxwAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T16:36:49.72Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Factorial.cs",
+              "DocumentMoniker": "D:\\Arpeet\\Visual Studio\\C# Repos\\FirstApp\\FirstApp\\Factorial.cs",
+              "RelativeDocumentMoniker": "FirstApp\\Factorial.cs",
+              "ToolTip": "D:\\Arpeet\\Visual Studio\\C# Repos\\FirstApp\\FirstApp\\Factorial.cs",
+              "RelativeToolTip": "FirstApp\\Factorial.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAwwBgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T16:25:01.533Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "MultTable.cs",
+              "DocumentMoniker": "D:\\Arpeet\\Visual Studio\\C# Repos\\FirstApp\\FirstApp\\MultTable.cs",
+              "RelativeDocumentMoniker": "FirstApp\\MultTable.cs",
+              "ToolTip": "D:\\Arpeet\\Visual Studio\\C# Repos\\FirstApp\\FirstApp\\MultTable.cs",
+              "RelativeToolTip": "FirstApp\\MultTable.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAzwBwAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T16:24:17.596Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "SumOfN.cs",
+              "DocumentMoniker": "D:\\Arpeet\\Visual Studio\\C# Repos\\FirstApp\\FirstApp\\SumOfN.cs",
+              "RelativeDocumentMoniker": "FirstApp\\SumOfN.cs",
+              "ToolTip": "D:\\Arpeet\\Visual Studio\\C# Repos\\FirstApp\\FirstApp\\SumOfN.cs",
+              "RelativeToolTip": "FirstApp\\SumOfN.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T16:24:02.404Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Grade.cs",
+              "DocumentMoniker": "D:\\Arpeet\\Visual Studio\\C# Repos\\FirstApp\\FirstApp\\Grade.cs",
+              "RelativeDocumentMoniker": "FirstApp\\Grade.cs",
+              "ToolTip": "D:\\Arpeet\\Visual Studio\\C# Repos\\FirstApp\\FirstApp\\Grade.cs",
+              "RelativeToolTip": "FirstApp\\Grade.cs",
+              "ViewState": "AgIAACgAAAAAAAAAAADwvzUAAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T16:23:41.398Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Votability.cs",
+              "DocumentMoniker": "D:\\Arpeet\\Visual Studio\\C# Repos\\FirstApp\\FirstApp\\Votability.cs",
+              "RelativeDocumentMoniker": "FirstApp\\Votability.cs",
+              "ToolTip": "D:\\Arpeet\\Visual Studio\\C# Repos\\FirstApp\\FirstApp\\Votability.cs",
+              "RelativeToolTip": "FirstApp\\Votability.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAADwvyIAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T16:23:12.135Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Largest.cs",
+              "DocumentMoniker": "D:\\Arpeet\\Visual Studio\\C# Repos\\FirstApp\\FirstApp\\Largest.cs",
+              "RelativeDocumentMoniker": "FirstApp\\Largest.cs",
+              "ToolTip": "D:\\Arpeet\\Visual Studio\\C# Repos\\FirstApp\\FirstApp\\Largest.cs",
+              "RelativeToolTip": "FirstApp\\Largest.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAADwvygAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T16:22:09.063Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "OddEven.cs",
+              "DocumentMoniker": "D:\\Arpeet\\Visual Studio\\C# Repos\\FirstApp\\FirstApp\\OddEven.cs",
+              "RelativeDocumentMoniker": "FirstApp\\OddEven.cs",
+              "ToolTip": "D:\\Arpeet\\Visual Studio\\C# Repos\\FirstApp\\FirstApp\\OddEven.cs",
+              "RelativeToolTip": "FirstApp\\OddEven.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAADwvxkAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T16:21:43.118Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "MathOperations.cs",
+              "DocumentMoniker": "D:\\Arpeet\\Visual Studio\\C# Repos\\FirstApp\\FirstApp\\MathOperations.cs",
+              "RelativeDocumentMoniker": "FirstApp\\MathOperations.cs",
+              "ToolTip": "D:\\Arpeet\\Visual Studio\\C# Repos\\FirstApp\\FirstApp\\MathOperations.cs",
+              "RelativeToolTip": "FirstApp\\MathOperations.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAADwvyMAAABWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T16:20:46.953Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
